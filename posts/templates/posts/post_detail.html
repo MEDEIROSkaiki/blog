@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+</head>
+<body>
+    <h1>{{ post.title }}</h1>
+    <p><strong>Descrição:</strong> {{ post.description }}</p>
+    <p><strong>Hashtags:</strong> {{ post.hashtags }}</p>
+    <p><strong>Tópico:</strong> {{ post.topic }}</p>
+    <a href="{% url 'post_list' %}">Voltar à lista</a>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Posts</title>
+</head>
+<body>
+    <h1>Posts Cadastrados</h1>
+    {% for post in posts %}
+        <h2>{{ post.title }}</h2>
+        <p><strong>Descrição:</strong> {{ post.description }}</p>
+        <p><strong>Hashtags:</strong> {{ post.hashtags }}</p>
+        <p><strong>Tópico:</strong> {{ post.topic }}</p>
+        <hr>
+    {% empty %}
+        <p>Nenhum post cadastrado.</p>
+    {% endfor %}
+</body>
+</html>
